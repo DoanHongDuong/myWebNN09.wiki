@@ -11,5 +11,5 @@ Methods
 ## User story 3
 php in advanced devolopment
 <?php
-@say = "hello"
+$say = "hello";
 
