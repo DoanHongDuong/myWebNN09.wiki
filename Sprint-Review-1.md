@@ -7,12 +7,20 @@
 php syntax
 
 ```php
-$age = 19;
-if ($age > 18) {
-    echo "Du tuoi bau cu";
-} else {
-    echo "Khong du tuoi";
-}
+$duong = "Duong";
+        echo $duong . "<br>";
+
+        $age = 19;
+        if ($age > 18) {    
+            echo "Du tuoi bau cu<br>";
+        } else {
+            echo "Khong du tuoi<br>";
+        }
+
+        $a = 5;
+        $b = 10;
+        $sum = $a + $b;
+        echo "sum = $sum<br>";
 ```
 **
 **
