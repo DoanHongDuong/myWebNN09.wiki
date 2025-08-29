@@ -13,7 +13,7 @@ if ($age > 18) {
 } else {
     echo "Khong du tuoi";
 }
-
+...
 
 
 
