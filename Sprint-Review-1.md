@@ -16,7 +16,7 @@ if ($age > 18) {
 ```
 **
 **
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/60abcbdb-fb24-4132-9e39-591512500b83" />
+<img width="750" height="258" alt="image" src="https://github.com/user-attachments/assets/5310f1f2-cdd3-41c6-8486-13a48449cd57" />
 
 
 ## User story 2
