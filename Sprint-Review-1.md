@@ -24,7 +24,7 @@ $duong = "Duong";
 ```
 **
 **
-<img width="750" height="258" alt="image" src="https://github.com/user-attachments/assets/5310f1f2-cdd3-41c6-8486-13a48449cd57" />
+<img width="512" height="181" alt="image" src="https://github.com/user-attachments/assets/fe3de8cf-0d42-4189-b665-633e2b256165" />
 
 
 ## User story 2
