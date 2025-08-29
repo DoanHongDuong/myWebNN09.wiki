@@ -25,7 +25,6 @@ class Duong extends Controller
         }
     }
 }
-![screenshot](https://github.com/user-attachments/assets/a4778851-b064-48d9-bcd9-ed3f2363d51b)
 
 
 
