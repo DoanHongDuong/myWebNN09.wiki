@@ -15,6 +15,9 @@ if ($age > 18) {
 }
 
 <img src="https://github.com/user-attachments/assets/a4778851-b064-48d9-bcd9-ed3f2363d51b" width="600">
+
+
+
 ## User story 2
 php programmig control
 ## User story 3
