@@ -25,7 +25,8 @@ class Duong extends Controller
         }
     }
 }
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a4778851-b064-48d9-bcd9-ed3f2363d51b" />
+<img width="500" height="500" alt="image" src="https://github.com/user-attachments/assets/a4778851-b064-48d9-bcd9-ed3f2363d51b" />
+
 
 ## User story 2
 php programmig control
