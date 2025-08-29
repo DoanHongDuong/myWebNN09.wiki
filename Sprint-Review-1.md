@@ -14,7 +14,9 @@ if ($age > 18) {
     echo "Khong du tuoi";
 }
 ```
-
+**
+**
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/60abcbdb-fb24-4132-9e39-591512500b83" />
 
 
 ## User story 2
