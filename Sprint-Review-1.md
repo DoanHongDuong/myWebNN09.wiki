@@ -31,7 +31,7 @@ $duong = "Duong";
 php programmig control
 ## User story 3
 Methods
-## User story 3
+## User story 4
 php in advanced devolopment
 <?php
 $say = "hello";
