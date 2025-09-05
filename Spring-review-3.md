@@ -31,6 +31,35 @@ use Illuminate\Http\Request;
 
 class SinhVieController extends Controller
 {
-    //
+    public function hienthiSinhVien(){
+        return(view('',compact()));
+    }
 }
+```
+## User Story 6: View
+View là dùng để hiển thị giao diện người dùng, không chứa logic xử lí phức tạp, chỉ hiển thị những gì mà Controller gửi đến.
+```
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class SinhVieController extends Controller
+{
+    public function hienthiSinhVien()
+    {
+        $sinhviens = [
+            ['ten' => 'Nguyễn Văn A', 'lop' => '12A1'],
+            ['ten' => 'Trần Thị B', 'lop' => '12A2'],
+            ['ten' => 'Lê Văn C', 'lop' => '12A3']
+        ];
+
+        return view('sinhvien.index', compact('sinhviens'));
+    }
+}
+```
+và Route 
+```
+Route::get('/hienthiSinhVien', 'App\Http\Controllers\SinhVienController@hienthiSinhVien');
 ```
