@@ -28,11 +28,11 @@ $duong = "Duong";
 
 
 ## User story 2
-php programmig control
+Php programmig control
 ## User story 3
 Methods
 ## User story 4
-php in advanced devolopment
+Php in advanced devolopment
 <?php
 $say = "hello";
 
