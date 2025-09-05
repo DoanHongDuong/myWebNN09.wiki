@@ -9,4 +9,12 @@ Route::get('/hello', function () {<br>
 });<br>
 và Route sẽ trỏ đến controller<br>
 Route::get('/users', [UserController::class, 'index']);
-<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7b483c8e-1ab5-408e-8b86-efc4c5222d91" />
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7b483c8e-1ab5-408e-8b86-efc4c5222d91" /><br>
+## User story 6: Controller
+Là thành phần quan trọng trong mô hình Model - View - Controller<br>
+Controller là nơi xử lý logic nghiệp vụ cho ứng dụng web.
+Nó nhận yêu cầu (request) từ người dùng, xử lý (thường thông qua Model), và trả về kết quả (thường là View hoặc JSON).
+Nói đơn giản:
+Route nhận URL → gọi Controller
+Controller xử lý logic → gọi Model nếu cần
+Controller trả về View hoặc Response
