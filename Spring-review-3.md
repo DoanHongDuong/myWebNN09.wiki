@@ -6,6 +6,6 @@ Ví dụ trong web.php
 use Illuminate\Support\Facades\Route;<br>
 Route::get('/hello', function () {<br>
     return 'Hello, Laravel!';<br>
-});
-và Route sẽ trỏ đến controller
+});<br>
+và Route sẽ trỏ đến controller<br>
 Route::get('/users', [UserController::class, 'index']);
