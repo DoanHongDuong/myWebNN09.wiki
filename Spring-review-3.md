@@ -3,9 +3,9 @@
 Route (Tuyến đường) trong Laravel dùng để định tuyến các yêu cầu HTTP (ví dụ: GET, POST, PUT, DELETE) đến controller hoặc closure (hàm) tương ứng.
 Nói đơn giản, route là cầu nối giữa URL và logic xử lý trong ứng dụng của bạn.
 Ví dụ trong web.php
-use Illuminate\Support\Facades\Route;
-Route::get('/hello', function () {
-    return 'Hello, Laravel!';
+use Illuminate\Support\Facades\Route;<br>
+Route::get('/hello', function () {<br>
+    return 'Hello, Laravel!';<br>
 });
 và Route sẽ trỏ đến controller
 Route::get('/users', [UserController::class, 'index']);
