@@ -63,3 +63,9 @@ và Route
 ```
 Route::get('/hienthiSinhVien', 'App\Http\Controllers\SinhVienController@hienthiSinhVien');
 ```
+###Codee
+Resources\View\SinhVien.blade.php
+```
+php artisan make:view SinhVien
+```
+do SinhVienCotroller điều khiển
