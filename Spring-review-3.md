@@ -55,7 +55,7 @@ class SinhVieController extends Controller
             ['ten' => 'Lê Văn C', 'lop' => '12A3']
         ];
 
-        return view('sinhvien.index', compact('sinhviens'));
+        return view('SinhVien', compact('sinhviens'));
     }
 }
 ```
