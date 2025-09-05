@@ -68,4 +68,5 @@ do SinhVienCotroller điều khiển
 giao diện đồ họa:
 + CSS
 +JS
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/b533deba-03d8-48c9-9bbe-c7a711a16387" />
+<img width="733" height="274" alt="image" src="https://github.com/user-attachments/assets/38094ba7-1115-4b2e-87d9-1a3929027507" />
+
