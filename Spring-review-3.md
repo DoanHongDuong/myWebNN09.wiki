@@ -49,13 +49,9 @@ class SinhVieController extends Controller
 {
     public function hienthiSinhVien()
     {
-        $sinhviens = [
-            ['ten' => 'Nguyễn Văn A', 'lop' => '12A1'],
-            ['ten' => 'Trần Thị B', 'lop' => '12A2'],
-            ['ten' => 'Lê Văn C', 'lop' => '12A3']
-        ];
+        $diachi = "Dai Hoc Phenikaa";
 
-        return view('SinhVien', compact('sinhviens'));
+        return view('SinhVien', compact('diachi'));
     }
 }
 ```
@@ -69,3 +65,6 @@ Resources\View\SinhVien.blade.php
 php artisan make:view SinhVien
 ```
 do SinhVienCotroller điều khiển
+giao diện đồ họa:
++ CSS
++JS
