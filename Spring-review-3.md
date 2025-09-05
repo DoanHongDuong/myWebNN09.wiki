@@ -18,3 +18,19 @@ Nói đơn giản:
 Route nhận URL → gọi Controller
 Controller xử lý logic → gọi Model nếu cần
 Controller trả về View hoặc Response
+###Code: Giả dụ
+SinhVienController.php
+Pah:App\Http\Controllers\SinhVienController
+```
+php artisan make:controller SinhVienController
+<?php
+
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+
+class SinhVieController extends Controller
+{
+    //
+}
+```
