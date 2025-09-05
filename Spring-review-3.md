@@ -9,3 +9,4 @@ Route::get('/hello', function () {<br>
 });<br>
 và Route sẽ trỏ đến controller<br>
 Route::get('/users', [UserController::class, 'index']);
+<img width="960" height="1280" alt="image" src="https://github.com/user-attachments/assets/7b483c8e-1ab5-408e-8b86-efc4c5222d91" />
