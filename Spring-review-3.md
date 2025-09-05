@@ -4,7 +4,6 @@ Route (Tuyến đường) trong Laravel dùng để định tuyến các yêu c�
 Nói đơn giản, route là cầu nối giữa URL và logic xử lý trong ứng dụng của bạn.
 Ví dụ trong web.php
 use Illuminate\Support\Facades\Route;
-
 Route::get('/hello', function () {
     return 'Hello, Laravel!';
 });
