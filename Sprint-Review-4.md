@@ -45,10 +45,15 @@ php artisan migrate
 3. Cho du lieu vao bang trong DSseeder
 <img width="1284" height="295" alt="image" src="https://github.com/user-attachments/assets/6c1f7f01-6068-4858-ad45-da151d73aeef" />
 
-#User story 10:
+# User story 10:
 1. Định nghĩa
 CRUD là viết tắt của bốn thao tác cơ bản khi làm việc với cơ sở dữ liệu hoặc một hệ thống lưu trữ dữ liệu:
 C – Create: Tạo mới (ví dụ: thêm bản ghi vào bảng, thêm người dùng mới).<br>
 R – Read: Đọc, truy vấn dữ liệu (ví dụ: lấy danh sách sinh viên từ bảng).<br>
 U – Update: Cập nhật, chỉnh sửa dữ liệu đã có (ví dụ: đổi tên sinh viên từ "Nam" thành "Minh").<br>
 D – Delete: Xóa dữ liệu (ví dụ: xóa sinh viên có ID = 5).<br>
+
+2. Code
+
+
+3. Review
