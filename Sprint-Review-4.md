@@ -56,5 +56,33 @@ D – Delete: Xóa dữ liệu (ví dụ: xóa sinh viên có ID = 5).<br>
 
 2. Code
 
+Read
+StudentController
+```
+class StudentController extends Controller
+{
+    public function readStudent()
+    {
+        $student = Student::All();
+        return view('Student', compact('student'));
+    }
+}
+```
+Student.blade.php
+```
+<div>
+  
+@foreach($student as $st)
+
+<div class ="row">
+<div class ="col"> {{$st -> studentName}}</div>
+<div class ="col"> {{$st -> studentAddress}}</div>
+
+</div>
+
+@endforeach
+</div>
+```
+
 
 3. Review
