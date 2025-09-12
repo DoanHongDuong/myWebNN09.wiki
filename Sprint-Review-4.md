@@ -43,3 +43,10 @@ php artisan  make:migration create_student_table
 php artisan migrate
 ```
 3. Cho du lieu vao bang trong DSseeder
+#User story 10:
+1. Định nghĩa
+CRUD là viết tắt của bốn thao tác cơ bản khi làm việc với cơ sở dữ liệu hoặc một hệ thống lưu trữ dữ liệu:
+C – Create: Tạo mới (ví dụ: thêm bản ghi vào bảng, thêm người dùng mới).
+R – Read: Đọc, truy vấn dữ liệu (ví dụ: lấy danh sách sinh viên từ bảng).
+U – Update: Cập nhật, chỉnh sửa dữ liệu đã có (ví dụ: đổi tên sinh viên từ "Nam" thành "Minh").
+D – Delete: Xóa dữ liệu (ví dụ: xóa sinh viên có ID = 5).
