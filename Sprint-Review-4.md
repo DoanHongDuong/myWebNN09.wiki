@@ -48,6 +48,7 @@ php artisan migrate
 # User story 10:
 1. Định nghĩa
 CRUD là viết tắt của bốn thao tác cơ bản khi làm việc với cơ sở dữ liệu hoặc một hệ thống lưu trữ dữ liệu:
+
 C – Create: Tạo mới (ví dụ: thêm bản ghi vào bảng, thêm người dùng mới).<br>
 R – Read: Đọc, truy vấn dữ liệu (ví dụ: lấy danh sách sinh viên từ bảng).<br>
 U – Update: Cập nhật, chỉnh sửa dữ liệu đã có (ví dụ: đổi tên sinh viên từ "Nam" thành "Minh").<br>
