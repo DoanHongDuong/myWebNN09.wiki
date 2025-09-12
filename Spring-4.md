@@ -5,15 +5,19 @@
 ```
 <?php
 
+<?php
+
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
 
-class Cup extends Model
+class Student extends Model
 {
     public $fillable = [
-        'name',
-        'class',
+        'studentID',
+        'studentName',
+        'studentClass',
     ];
 }
 ```
+Table: Student(studentID, studentName,studentClass).
