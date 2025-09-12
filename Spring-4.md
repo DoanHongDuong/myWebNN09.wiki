@@ -5,8 +5,6 @@
 ```
 <?php
 
-<?php
-
 namespace App\Models;
 
 use Illuminate\Database\Eloquent\Model;
@@ -18,7 +16,11 @@ class Student extends Model
         'studentName',
         'studentClass',
     ];
+    public function student(){
+        return $this->belongTo(StudentModel::class, 'student_id');
+    }
 }
+
 ```
 Table: Student(studentID, studentName,studentClass).
 # User Story 9
