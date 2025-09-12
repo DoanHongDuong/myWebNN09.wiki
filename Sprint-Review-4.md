@@ -22,6 +22,11 @@ class Student extends Model
 }
 
 ```
-Table: Student(studentID, studentName,studentClass).
+Table: Student(student_id,studentID, studentName,studentClass).
 # User Story 9
 -ORM trong Laravel được gọi là Eloquent ORM,cho phép bạn tương tác với cơ sở dữ liệu mà không phải viết SQL thủ công. Eloquent sử dụng các Model để đại diện cho các bảng trong cơ sở dữ liệu, và thông qua các phương thức của Model, bạn có thể thực hiện các thao tác CRUD (Create, Read, Update, Delete) dễ dàng.
+```
+php artisan key:generate
+php artisan migrate
+php artisan db:seed
+```
