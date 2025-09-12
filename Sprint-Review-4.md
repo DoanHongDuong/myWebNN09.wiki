@@ -43,6 +43,8 @@ php artisan  make:migration create_student_table
 php artisan migrate
 ```
 3. Cho du lieu vao bang trong DSseeder
+<img width="1284" height="295" alt="image" src="https://github.com/user-attachments/assets/6c1f7f01-6068-4858-ad45-da151d73aeef" />
+
 #User story 10:
 1. Định nghĩa
 CRUD là viết tắt của bốn thao tác cơ bản khi làm việc với cơ sở dữ liệu hoặc một hệ thống lưu trữ dữ liệu:
