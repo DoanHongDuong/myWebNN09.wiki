@@ -16,17 +16,30 @@ class Student extends Model
         'studentName',
         'studentClass',
     ];
-    public function student(){
-        return $this->belongTo(StudentModel::class, 'student_id');
-    }
 }
 
 ```
 Table: Student(student_id,studentID, studentName,studentClass).
 # User Story 9
 -ORM trong Laravel được gọi là Eloquent ORM,cho phép bạn tương tác với cơ sở dữ liệu mà không phải viết SQL thủ công. Eloquent sử dụng các Model để đại diện cho các bảng trong cơ sở dữ liệu, và thông qua các phương thức của Model, bạn có thể thực hiện các thao tác CRUD (Create, Read, Update, Delete) dễ dàng.
+### 2.Code
 ```
 php artisan key:generate
 php artisan migrate
 php artisan db:seed
 ```
+1.Student Model
+Class Student extends Model{
+}
+```
+php artisan key:generate
+```
+2.student table
+php artisan  make:migration create_student_table
+2:methods:
++ up
++down
+```
+php artisan migrate
+```
+3. Cho du lieu vao bang trong DSseeder
