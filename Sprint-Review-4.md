@@ -86,3 +86,6 @@ Student.blade.php
 
 
 3. Review
+
+Read
+![alt](https://github.com/DoanHongDuong/myWebNN09/blob/main/demo/read.png)
