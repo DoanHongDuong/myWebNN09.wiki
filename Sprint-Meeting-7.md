@@ -1,7 +1,11 @@
 # User story 14. Restful API (GET)
 ### Miêu tả (What it is)
-- là một kiến trúc cho phép các hệ thống giao tiếp với nhau qua HTTP, chủ yếu được sử dụng để phát triển các dịch vụ web. API RESTful tuân theo các nguyên lý đơn giản và dễ sử dụng, bao gồm các phương thức HTTP (GET, POST, PUT, DELETE,...) để thực hiện các thao tác CRUD (Create, Read, Update, Delete) trên tài nguyên.
+- GET là một trong các phương thức HTTP được sử dụng trong RESTful API.
+- Mục đích của phương thức GET là lấy hoặc truy vấn dữ liệu từ một tài nguyên mà không thay đổi trạng thái của nó.
+- Ví dụ: Khi bạn gọi một API GET để lấy danh sách người dùng, server sẽ trả về một danh sách các đối tượng người dùng mà không thay đổi bất kỳ dữ liệu nào trên server.
 ### Code
 
 ### Demo
 # User story 15. Restful API (POST)
+### Miêu tả (What it is)
+- POST là một trong các phương thức HTTP quan trọng trong RESTful API, chủ yếu dùng để gửi dữ liệu lên server và yêu cầu server thực hiện một hành động nào đó, thường là tạo mới tài nguyên (thêm dữ liệu vào cơ sở dữ liệu).
