@@ -6,6 +6,9 @@
 ### Code
 
 ### Demo
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f776d32d-2617-4842-80ac-01d932030b59" />
+<img width="1920" height="90" alt="image" src="https://github.com/user-attachments/assets/feb7c66e-51de-441b-b138-e581849f121f" />
+
 # User story 15. Restful API (POST)
 ### Miêu tả (What it is)
 - POST là một trong các phương thức HTTP quan trọng trong RESTful API, chủ yếu dùng để gửi dữ liệu lên server và yêu cầu server thực hiện một hành động nào đó, thường là tạo mới tài nguyên (thêm dữ liệu vào cơ sở dữ liệu).
