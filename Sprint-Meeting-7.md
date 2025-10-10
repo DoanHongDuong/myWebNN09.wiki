@@ -7,7 +7,8 @@
 
 ### Demo
 <img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/f776d32d-2617-4842-80ac-01d932030b59" />
-<img width="100%" height="500" alt="image" src="https://github.com/user-attachments/assets/feb7c66e-51de-441b-b138-e581849f121f" />
+<img width="1920" height="48" alt="image" src="https://github.com/user-attachments/assets/22b79735-4f51-4818-a894-d479e27d53b0" />
+
 
 # User story 15. Restful API (POST)
 ### Miêu tả (What it is)
