@@ -36,7 +36,7 @@ class SinhVieController extends Controller
     }
 }
 ```
-## User Story 6: View
+## User Story 7: View
 View là dùng để hiển thị giao diện người dùng, không chứa logic xử lí phức tạp, chỉ hiển thị những gì mà Controller gửi đến.
 ```
 <?php
