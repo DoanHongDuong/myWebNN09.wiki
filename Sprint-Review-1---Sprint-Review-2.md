@@ -29,6 +29,37 @@ $duong = "Duong";
 
 ## User story 2:Php programmig control
 Tập trung vào các cấu trúc điều khiển trong PHP như if-else, switch-case, vòng lặp (for, while, foreach), giúp điều hướng luồng chương trình theo điều kiện và lặp lại công việc.
+### Code
+```php
+class Test extends Controller
+{
+    public function index()
+    {
+        $age = 20;
+        $output = '';
+
+        // If - else
+        if ($age >= 18) {
+            $output .= "Bạn đã đủ tuổi trưởng thành.";
+        } else {
+            $output .= "Bạn chưa đủ tuổi.";
+        }
+
+        $output .= "<br>Số từ 1 đến 5: ";
+        for ($i = 1; $i <= 5; $i++) {
+            $output .= $i . " ";
+        }
+
+        $colors = ["Đỏ", "Xanh", "Vàng"];
+        $output .= "<br>Màu sắc: ";
+        foreach ($colors as $color) {
+            $output .= $color . " ";
+        }
+
+        return $output;
+    }
+}
+```
 ## User story 3:Methods
 Giới thiệu về phương thức (methods) trong PHP, tức là các hàm bên trong class để thực thi hành động cụ thể hoặc trả về dữ liệu, giúp tổ chức code theo hướng đối tượng (OOP).
 ## User story 4:Php in advanced devolopment
