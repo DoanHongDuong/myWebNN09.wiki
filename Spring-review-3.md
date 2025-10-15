@@ -18,7 +18,7 @@ Nói đơn giản:
 Route nhận URL → gọi Controller
 Controller xử lý logic → gọi Model nếu cần
 Controller trả về View hoặc Response
-###Code: Giả dụ
+### Code: Giả dụ
 SinhVienController.php
 Pah:App\Http\Controllers\SinhVienController
 ```
@@ -59,7 +59,7 @@ và Route
 ```
 Route::get('/hienthiSinhVien', 'App\Http\Controllers\SinhVienController@hienthiSinhVien');
 ```
-###Codee
+### Code
 Resources\View\SinhVien.blade.php
 ```
 php artisan make:view SinhVien
