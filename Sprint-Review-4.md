@@ -151,6 +151,33 @@ Student.blade.php
 3. Review
 
 Read
-![alt](https://github.com/DoanHongDuong/myWebNN09/blob/main/demo/read.png)<br>
 <img width="1169" height="460" alt="image" src="https://github.com/user-attachments/assets/7e1ad598-54df-4999-b514-6dca575a7b78" />
+## Create
+### Code
+```
+public function create()
+    {
+        return view('create'); 
+    }
+
+    public function store(Request $request)
+    {
+        $request->validate([
+            'studentID' => 'required|unique:students,studentID',
+            'studentName' => 'required',
+            'studentClass' => 'required',
+        ]);
+
+        Student::create([
+            'studentID' => $request->studentID,
+            'studentName' => $request->studentName,
+            'studentClass' => $request->studentClass,
+        ]);
+
+        return redirect()->route('students.index')->with('success', 'Thêm sinh viên thành công!');
+    }
+```
+Create
+<img width="847" height="658" alt="image" src="https://github.com/user-attachments/assets/5b8d1570-d451-4b82-b76e-41b9f31c1e96" />
+
 
