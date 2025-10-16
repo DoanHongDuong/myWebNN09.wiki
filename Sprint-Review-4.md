@@ -59,29 +59,92 @@ D – Delete: Xóa dữ liệu (ví dụ: xóa sinh viên có ID = 5).<br>
 Read
 StudentController
 ```
-class StudentController extends Controller
-{
-    public function readStudent()
+ public function index()
     {
-        $student = Student::All();
-        return view('Student', compact('student'));
+        $students = Student::all();
+        return view('index', compact('students')); 
     }
-}
 ```
 Student.blade.php
 ```
-<div>
-  
-@foreach($student as $st)
+<!-- resources/views/index.blade.php -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Danh sách sinh viên</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 
-<div class ="row">
-<div class ="col"> {{$st -> studentName}}</div>
-<div class ="col"> {{$st -> studentAddress}}</div>
+    <style>
+        body {
+            background-color: #f8f9fa;
+            padding-top: 40px;
+        }
+        .container {
+            max-width: 800px;
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        .btn-space {
+            margin-right: 6px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="mb-4">Danh sách sinh viên</h1>
 
-</div>
+        <div class="text-end mb-3">
+            <a href="{{ url('/students/create') }}" class="btn btn-primary">
+                ➕ Thêm sinh viên mới
+            </a>
+        </div>
 
-@endforeach
-</div>
+        @if ($students->isEmpty())
+            <div class="alert alert-warning text-center">
+                Chưa có sinh viên nào trong danh sách.
+            </div>
+        @else
+            <table class="table table-striped table-bordered align-middle">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Tên sinh viên</th>
+                        <th>Mã sinh viên</th>
+                        <th>Lớp</th>
+                        <th>Hành động</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach ($students as $student)
+                        <tr>
+                            <td>{{ $student->studentName }}</td>
+                            <td>{{ $student->studentID }}</td>
+                            <td>{{ $student->studentClass }}</td>
+                            <td>
+                                <a href="{{ route('students.show', $student->id) }}" class="btn btn-info btn-sm btn-space">Xem</a>
+                                <a href="{{ route('students.edit', $student->id) }}" class="btn btn-warning btn-sm btn-space">Sửa</a>
+                                <form action="{{ route('students.destroy', $student->id) }}" method="POST" style="display:inline">
+                                    @csrf
+                                    @method('DELETE')
+                                    <button type="submit" class="btn btn-danger btn-sm"
+                                            onclick="return confirm('Bạn có chắc muốn xóa sinh viên này?')">
+                                        Xóa
+                                    </button>
+                                </form>
+                            </td>
+                        </tr>
+                    @endforeach
+                </tbody>
+            </table>
+        @endif
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
 ```
 
 
