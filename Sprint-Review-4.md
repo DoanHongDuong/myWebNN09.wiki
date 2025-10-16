@@ -152,4 +152,5 @@ Student.blade.php
 
 Read
 ![alt](https://github.com/DoanHongDuong/myWebNN09/blob/main/demo/read.png)<br>
-<img width="139" height="168" alt="image" src="https://github.com/user-attachments/assets/f6d1453d-4866-48e5-9774-534388955683" />
+<img width="1169" height="460" alt="image" src="https://github.com/user-attachments/assets/7e1ad598-54df-4999-b514-6dca575a7b78" />
+
