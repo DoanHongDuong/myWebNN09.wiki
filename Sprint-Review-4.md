@@ -56,7 +56,7 @@ D – Delete: Xóa dữ liệu (ví dụ: xóa sinh viên có ID = 5).<br>
 
 2. Code
 
-Read
+##Read
 StudentController
 ```
  public function index()
@@ -150,7 +150,7 @@ Student.blade.php
 
 3. Review
 
-Read
+##Read
 <img width="1169" height="460" alt="image" src="https://github.com/user-attachments/assets/7e1ad598-54df-4999-b514-6dca575a7b78" />
 ## Create
 ### Code
@@ -179,5 +179,34 @@ public function create()
 ```
 Create
 <img width="847" height="658" alt="image" src="https://github.com/user-attachments/assets/5b8d1570-d451-4b82-b76e-41b9f31c1e96" />
+## Update
+### Code
+```
+ public function edit($id)
+    {
+        $student = Student::findOrFail($id);
+        return view('edit', compact('student')); 
+    }
+
+    public function update(Request $request, $id)
+    {
+        $student = Student::findOrFail($id);
+
+        $request->validate([
+            'studentName' => 'required',
+            'studentClass' => 'required',
+        ]);
+
+        $student->update([
+            'studentName' => $request->studentName,
+            'studentClass' => $request->studentClass,
+        ]);
+
+        return redirect()->route('students.index')->with('success', 'Cập nhật sinh viên thành công!');
+    }
+```
+Update
+<img width="781" height="663" alt="image" src="https://github.com/user-attachments/assets/3f1d9e38-7e19-4591-8ac6-72f6d28b63fe" />
+
 
 
