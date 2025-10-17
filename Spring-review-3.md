@@ -109,5 +109,7 @@ do SinhVienCotroller điều khiển
 giao diện đồ họa:
 + CSS
 +JS
+
 <img width="1080" height="475" alt="image" src="https://github.com/user-attachments/assets/a6998f4b-3db6-4e2d-a27a-5590e3aa6507" />
+
 
