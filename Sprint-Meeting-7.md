@@ -4,10 +4,42 @@
 - Mục đích của phương thức GET là lấy hoặc truy vấn dữ liệu từ một tài nguyên mà không thay đổi trạng thái của nó.
 - Ví dụ: Khi bạn gọi một API GET để lấy danh sách người dùng, server sẽ trả về một danh sách các đối tượng người dùng mà không thay đổi bất kỳ dữ liệu nào trên server.
 ### Code
+```
+<?php
 
+namespace App\Http\Controllers;
+
+use Illuminate\Http\Request;
+use App\Models\Student;
+
+class apiUserController extends Controller
+{
+    public function userGetJson(Request $request)
+    {
+        $students = Student::all();
+        $studentsJson = json_decode($students, true);
+        return response()->json($studentsJson);
+    }
+
+    public function jsonInputPost(Request $request)
+    {
+        $jsondata = file_get_contents('php://input');
+        $data = json_decode($jsondata, true);
+
+        echo $data['name'];
+
+        return response()->json([
+            [
+                'JSON BODY post success' => true,
+                'data' => $data
+            ]
+        ]);
+    }
+}
+```
 ### Demo
-<img width="1920" height="500" alt="image" src="https://github.com/user-attachments/assets/f776d32d-2617-4842-80ac-01d932030b59" />
-<img width="1920" height="48" alt="image" src="https://github.com/user-attachments/assets/22b79735-4f51-4818-a894-d479e27d53b0" />
+<img width="1788" height="102" alt="image" src="https://github.com/user-attachments/assets/c14b6659-7a27-4ad0-bfd1-50aba2761818" />
+<img width="1390" height="340" alt="image" src="https://github.com/user-attachments/assets/827b4858-cf76-4851-9755-10085931d884" />
 
 
 # User story 15. Restful API (POST)
