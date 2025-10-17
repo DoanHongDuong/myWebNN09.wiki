@@ -22,42 +22,83 @@ Controller trả về View hoặc Response
 SinhVienController.php
 Pah:App\Http\Controllers\SinhVienController
 ```
-php artisan make:controller SinhVienController
 <?php
 
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
+use App\Models\Student;
 
-class SinhVieController extends Controller
+class StudentController extends Controller
 {
-    public function hienthiSinhVien(){
-        return(view('',compact()));
-    }
-}
-```
-## User Story 7: View
-View là dùng để hiển thị giao diện người dùng, không chứa logic xử lí phức tạp, chỉ hiển thị những gì mà Controller gửi đến.
-```
-<?php
-
-namespace App\Http\Controllers;
-
-use Illuminate\Http\Request;
-
-class SinhVieController extends Controller
-{
-    public function hienthiSinhVien()
+    public function index()
     {
-        $diachi = "Dai Hoc Phenikaa";
+        $students = Student::all();
+        return view('index', compact('students')); 
+    }
 
-        return view('SinhVien', compact('diachi'));
+    public function create()
+    {
+        return view('create'); 
+    }
+
+    public function store(Request $request)
+    {
+        $request->validate([
+            'studentID' => 'required|unique:students,studentID',
+            'studentName' => 'required',
+            'studentClass' => 'required',
+        ]);
+
+        Student::create([
+            'studentID' => $request->studentID,
+            'studentName' => $request->studentName,
+            'studentClass' => $request->studentClass,
+        ]);
+
+        return redirect()->route('students.index')->with('success', 'Thêm sinh viên thành công!');
+    }
+
+    public function show($id)
+    {
+        $student = Student::findOrFail($id);
+        return view('show', compact('student')); 
+    }
+
+    public function edit($id)
+    {
+        $student = Student::findOrFail($id);
+        return view('edit', compact('student')); 
+    }
+
+    public function update(Request $request, $id)
+    {
+        $student = Student::findOrFail($id);
+
+        $request->validate([
+            'studentName' => 'required',
+            'studentClass' => 'required',
+        ]);
+
+        $student->update([
+            'studentName' => $request->studentName,
+            'studentClass' => $request->studentClass,
+        ]);
+
+        return redirect()->route('students.index')->with('success', 'Cập nhật sinh viên thành công!');
+    }
+    public function destroy($id)
+    {
+        $student = Student::findOrFail($id);
+        $student->delete();
+
+        return redirect()->route('students.index')->with('success', 'Xóa sinh viên thành công!');
     }
 }
-```
+
 và Route 
 ```
-Route::get('/hienthiSinhVien', 'App\Http\Controllers\SinhVienController@hienthiSinhVien');
+Route::resource('students', StudentController::class);
 ```
 ### Code
 Resources\View\SinhVien.blade.php
@@ -68,5 +109,5 @@ do SinhVienCotroller điều khiển
 giao diện đồ họa:
 + CSS
 +JS
-<img width="733" height="274" alt="image" src="https://github.com/user-attachments/assets/38094ba7-1115-4b2e-87d9-1a3929027507" />
+<img width="1080" height="475" alt="image" src="https://github.com/user-attachments/assets/a6998f4b-3db6-4e2d-a27a-5590e3aa6507" />
 
